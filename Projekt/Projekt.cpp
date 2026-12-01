@@ -258,7 +258,6 @@ void showHistory() {
       anyPrinted = true;
     }
   }
-  cout.unsetf(ios::fixed);
 
   if (!anyPrinted) {
     cout << "No data for the selected filter." << endl;
@@ -291,7 +290,6 @@ void printAllHistory() {
          << setprecision(2) << InfectionProgress.infRate[i] << setw(11)
          << InfectionProgress.recRate[i] << endl;
   }
-  cout.unsetf(ios::fixed);
 }
 
 void delete_record() {
